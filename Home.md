@@ -6,8 +6,8 @@
 You need to pull first.
 
 ### Error on Pull: Checkout conflict
-You have a local change that you did not commit. 
-You can 1) commit without pushing your local change or 2) delete your local change by replacing the changed files/folders with a previous version.
+You have a local update that you did not commit. 
+You have to options: 1) if you like your local update, you can commit it without pushing or 2) if you don't like your local update you can delete it by replacing the changed files/folders with a previous version.
 Then you will be able to pull. This will maybe result in a conflict, if your colleagues changed the same lines.
 After resolving the conflict, commit all changed files and push.
 
