@@ -19,12 +19,12 @@ You accidentally entered a rebase procedure. To exit rebase, right click on the 
 ### Correcting the pull request
 There is no need to close and reopen the pull request, you can just fix the problems and push to your repository.
 
-### Changes outside of package
+### Changes outside of your package
 You are changing files outside of your java package. You can see the files that you are changing in the "Files changed" tab of your pull request on the github website. This list must contain only files in your package.
 
 You can replace them with the version from the main repository. To do that, right click on these files or folders -> Replace with -> Branch, Tag or Reference -> Remote tracking -> select the main repository -> Replace. If the files or folders do not exist in the main repository, you can simply delete them. Then commit and push to your repository. 
 
-### Hidden changes
+### Changes on hidden files
 You are changing some files or folders are hidden in the Java perspective of Eclipse. You can see all the files that you are changing in the "Files changed" tab of your pull request on the github website. This list must contain only files in your package.
 
 To see the files, go to the **Resource** perspective of Eclipse. Right click on these files or folders -> Replace with -> Branch, Tag or Reference -> Remote tracking -> select the main repository -> Replace. Then commit and push to your repository. 
