@@ -2,16 +2,17 @@
 
 ## Problems in Eclipse
 
-### Errors on Push 
-#### Rejected - non-fast-forward 
+### Error on Push: Rejected - non-fast-forward 
 You need to pull first.
 
-### Errors on Pull
-#### Checkout conflict
+### Error on Pull: Checkout conflict
 You have a local change that you did not commit. 
-You can 1) commit without pushing you local change or 2) delete your local change by replacing the changed files/folders with a previous version.
+You can 1) commit without pushing your local change or 2) delete your local change by replacing the changed files/folders with a previous version.
 Then you will be able to pull. This will maybe result in a conflict, if your colleagues changed the same lines.
 After resolving the conflict, commit all changed files and push.
+
+### The project is in Rebase state ("rebase" is written near the title of the project)
+You accidentally entered a rebase procedure. To exit rebase, right click on the project name in Eclipse, Team -> Rebase -> Abort Rebase
 
 ## Problems in the Pull Request
 ### Changes outside of package
