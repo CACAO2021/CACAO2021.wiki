@@ -15,15 +15,19 @@ After resolving the conflict, commit all changed files and push.
 You accidentally entered a rebase procedure. To exit rebase, right click on the project name in Eclipse, Team -> Rebase -> Abort Rebase.
 
 ## Problems in the Pull Request
+
+### Correcting the pull request
+There is no need to close and reopen the pull request, you can just fix the problems and push to your repository.
+
 ### Changes outside of package
 You are changing files outside of your java package. You can see the files that you are changing in the "Files changed" tab of your pull request on the github website. This list must contain only files in your package.
 
-You can replace them with the version from the main repository. To do that, right click on these files or folders -> Replace with -> Branch, Tag or Reference -> Remote tracking -> select the main repository -> Replace. If the files or folders do not exist in the main repository, you can simply delete them. Then commit and push to your repository. Don't close the pull request, it will be automatically updated.
+You can replace them with the version from the main repository. To do that, right click on these files or folders -> Replace with -> Branch, Tag or Reference -> Remote tracking -> select the main repository -> Replace. If the files or folders do not exist in the main repository, you can simply delete them. Then commit and push to your repository. 
 
 ### Hidden changes
 You are changing some files or folders are hidden in the Java perspective of Eclipse. You can see all the files that you are changing in the "Files changed" tab of your pull request on the github website. This list must contain only files in your package.
 
-To see the files, go to the **Resource** perspective of Eclipse. Right click on these files or folders -> Replace with -> Branch, Tag or Reference -> Remote tracking -> select the main repository -> Replace. Then commit and push to your repository. Don't close this pull request, it will be automatically updated.
+To see the files, go to the **Resource** perspective of Eclipse. Right click on these files or folders -> Replace with -> Branch, Tag or Reference -> Remote tracking -> select the main repository -> Replace. Then commit and push to your repository. 
 
 ### Compilation error
 Your code has a compilation error (red mark in Eclipse). You can read the error message by going in the tab "Checks" of your pull request and opening the log "Java CI / build". Please fix it and commit+push again.
@@ -31,5 +35,3 @@ Your code has a compilation error (red mark in Eclipse). You can read the error 
 ### Execution error
 Not accepting because the code does not pass the tests. You can run the same tests on your Eclipse, they are `test/abstraction/FiliereParDefaultTest.java` and `test/presentation/FenetrePrincipaleTest.java`. To run them in Eclipse right-click on "build.xml", Run As -> Ant Build. You will see the error message in the console.
 
-### Correcting the pull request
-No need to close and reopen the pull request, you can just fix the problems and push to your repository.
