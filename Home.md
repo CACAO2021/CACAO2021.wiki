@@ -12,7 +12,7 @@ Then you will be able to pull. This will maybe result in a conflict, if your col
 After resolving the conflict, commit all changed files and push.
 
 ### The project is in Rebase state ("rebase" is written near the title of the project)
-You accidentally entered a rebase procedure. To exit rebase, right click on the project name in Eclipse, Team -> Rebase -> Abort Rebase
+You accidentally entered a rebase procedure. To exit rebase, right click on the project name in Eclipse, Team -> Rebase -> Abort Rebase.
 
 ## Problems in the Pull Request
 ### Changes outside of package
