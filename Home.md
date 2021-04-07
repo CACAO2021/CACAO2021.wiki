@@ -36,5 +36,5 @@ To see the files, go to the **Resource** perspective of Eclipse. Right click on 
 Your code has a compilation error (red mark in Eclipse). You can read the error message by going in the tab "Checks" of your pull request and opening the log "Java CI / build". Please fix it and commit+push again.
 
 ### Execution error
-Not accepting because the code does not pass the tests. You can run the same tests on your Eclipse, they are `test/abstraction/FiliereParDefaultTest.java` and `test/presentation/FenetrePrincipaleTest.java`. To run them in Eclipse right-click on "build.xml", Run As -> Ant Build. You will see the error message in the console.
+Not accepting because the code does not pass the tests. You can run the same tests on your Eclipse, they are `test/abstraction/FiliereParDefaultTest.java` and `test/presentation/FenetrePrincipaleTest.java`. To run them in Eclipse right-click on "build.xml", Run As -> Ant Build. You will see the error message in the console. Correct the error and push to your repository.
 
