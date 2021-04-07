@@ -5,6 +5,9 @@
 ### Error on Push: Rejected - non-fast-forward 
 You need to pull first.
 
+### Error on Push: git-receive-pack not permitted
+Either your username/password are not correct, or you are not listed as a contributor for that repository (did you accept the invitation that the lieutenant sent you?)
+
 ### Error on Pull: Checkout conflict
 You have a local update that you did not commit. 
 You have to options: 1) if you like your local update, you can commit it without pushing or 2) if you don't like your local update you can delete it by replacing the changed files/folders with a previous version.
